@@ -1,0 +1,33 @@
+STUDY QUEST · UPDATE YOUR GITHUB PAGES WEBSITE
+
+Live URL: https://jonathanetate.github.io/Study-Quest/
+
+1. Open the GitHub repository: https://github.com/jonathanetate/Study-Quest
+2. Use Add file > Upload files. Replace these files in the published root folder:
+     index.html
+     spanish.html
+     sw.js
+     manifest.webmanifest
+     icon-192.png
+     icon-512.png
+3. Commit the changes to the branch used by GitHub Pages (often main).
+4. Open the existing live URL. The browser may need a refresh to get the new service worker.
+5. Keep using the SAME browser on the SAME device for saved progress. This update keeps the original browser storage key; no migration is required.
+
+WHAT CHANGED
+- The six evidence-driven adventure missions remain available.
+- Three 120-question practice exams remain available with prerecorded audio.
+- Exact answer: 1 point.
+- Accent or punctuation-only slip: 0.9 point.
+- Conservative one-character spelling slip: 0.75 point.
+- Grammar or meaning error: 0 points.
+- Practice returns feedback and asks for correction after partial-credit answers.
+- Only a complete mock with all listening and written items reviewed earns a readiness rank:
+  Level 10 = S-tier = A (90%+); Level 9 = A-tier = B (80-89%);
+  Level 8 = B-tier = C (70-79%); Level 7 = C-tier = D (60-69%);
+  Levels 1-6 = D-tier = below 60%.
+- Estimated practice scores are not guarantees of a teacher grade.
+- Practice progress / missions are tracked separately, so repetition cannot unlock A-tier.
+- Student responses remain stored locally in the browser, not uploaded to a server.
+
+IMPORTANT: This ZIP has not been pushed to GitHub automatically.

@@ -1,1 +1,16 @@
-const CACHE='study-quest-v1';const FILES=['./','./index.html','./spanish.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('study-quest-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return;e.respondWith(fetch(e.request).then(r=>{if(r.ok){const copy=r.clone();caches.open(CACHE).then(c=>c.put(e.request,copy)).catch(()=>{})}return r}).catch(async()=>{const hit=await caches.match(e.request);return hit|| (e.request.mode==='navigate'?await caches.match('./index.html'):Response.error())}))});
+// Study Quest v3: fresh pages first; cached files only when offline.
+const CACHE='studyquest-missions-v3-20261130';
+const FILES=['./','./index.html','./spanish.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(()=>self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('studyquest-') && k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
+});
+self.addEventListener('fetch', event => {
+  if(event.request.method!=='GET' || new URL(event.request.url).origin!==self.location.origin) return;
+  event.respondWith(fetch(event.request).then(res=>{
+    if(res.ok){const copy=res.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy)).catch(()=>{});}
+    return res;
+  }).catch(()=>caches.match(event.request)));
+});
