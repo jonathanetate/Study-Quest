@@ -1,11 +1,14 @@
 {
-  "name": "Study Quest · Spanish Adventure",
-  "short_name": "Study Quest",
-  "description": "Spanish 1 adventure missions and grade-linked readiness practice",
-  "start_url": "./index.html",
+  "name": "An Adventure in Madrid · Spanish Study Game",
+  "short_name": "Madrid Quest",
+  "description": "A graphical Spanish 1 adventure covering Lessons 1 and 2",
+  "start_url": "./spanish.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0c1427",
-  "theme_color": "#0c1427",
-  "icons": [{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]
+  "background_color": "#120c2b",
+  "theme_color": "#201044",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
 }

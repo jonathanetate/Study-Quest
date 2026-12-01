@@ -1,33 +1,40 @@
-STUDY QUEST · UPDATE YOUR GITHUB PAGES WEBSITE
+AN ADVENTURE IN MADRID · UPDATE YOUR GITHUB PAGES WEBSITE
 
 Live URL: https://jonathanetate.github.io/Study-Quest/
+Repository: https://github.com/jonathanetate/Study-Quest
 
-1. Open the GitHub repository: https://github.com/jonathanetate/Study-Quest
-2. Use Add file > Upload files. Replace these files in the published root folder:
-     index.html
-     spanish.html
-     sw.js
-     manifest.webmanifest
-     icon-192.png
-     icon-512.png
-3. Commit the changes to the branch used by GitHub Pages (often main).
-4. Open the existing live URL. The browser may need a refresh to get the new service worker.
-5. Keep using the SAME browser on the SAME device for saved progress. This update keeps the original browser storage key; no migration is required.
+The preferred update is to push commit:
+  Build graphical Madrid Spanish adventure
+
+If uploading through the GitHub website instead, replace or add these files in
+the repository root:
+  README.md
+  UPLOAD_INSTRUCTIONS.txt
+  index.html
+  spanish.html
+  styles.css
+  game.js
+  sw.js
+  manifest.webmanifest
+
+Keep the existing icon-192.png and icon-512.png files.
+
+After committing to main, GitHub Pages should update the same live URL. The new
+service worker uses a new cache name and network-first loading, but an already
+open copy may still need one refresh.
 
 WHAT CHANGED
-- The six evidence-driven adventure missions remain available.
-- Three 120-question practice exams remain available with prerecorded audio.
-- Exact answer: 1 point.
-- Accent or punctuation-only slip: 0.9 point.
-- Conservative one-character spelling slip: 0.75 point.
-- Grammar or meaning error: 0 points.
-- Practice returns feedback and asks for correction after partial-credit answers.
-- Only a complete mock with all listening and written items reviewed earns a readiness rank:
-  Level 10 = S-tier = A (90%+); Level 9 = A-tier = B (80-89%);
-  Level 8 = B-tier = C (70-79%); Level 7 = C-tier = D (60-69%);
-  Levels 1-6 = D-tier = below 60%.
-- Estimated practice scores are not guarantees of a teacher grade.
-- Practice progress / missions are tracked separately, so repetition cannot unlock A-tier.
-- Student responses remain stored locally in the browser, not uploaded to a server.
+- Rebuilt the old quiz interface as a graphical Madrid adventure.
+- Added an illustrated city map with seven unlockable locations.
+- Added illustrated landmark scenes, characters, dialogue, story objectives,
+  encounters, compass-shard progression, XP, streaks, and achievements.
+- Covers Spanish 1 Lessons 1–2 across ten mastery areas.
+- Includes 80 prompts across multiple choice, typed answers, sentence-building,
+  dialogue choices, and extended written responses.
+- Awards partial credit for accents, punctuation, and minor spelling.
+- Links grade range, level, and S/A/B/C/D tier to topic mastery.
+- Saves progress locally in the same browser and works offline after loading.
 
-IMPORTANT: This ZIP has not been pushed to GitHub automatically.
+IMPORTANT: If this file is being read from the handoff ZIP, the tested commit
+has not yet been pushed because GitHub was signed out and the connected GitHub
+integration had read-only access.
